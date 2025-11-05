@@ -3,6 +3,7 @@ import { Schibsted_Grotesk, Martian_Mono } from "next/font/google";
 import "./globals.css";
 import NavBar from "./components/NavBar";
 import ColorBends from "./components/ColorBends";
+import "../instrumentation-client";
 
 const schibstedGrotesk = Schibsted_Grotesk({
   variable: "--font-schibsted-sans",
